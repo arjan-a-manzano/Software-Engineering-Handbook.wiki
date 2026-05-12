@@ -1,5 +1,3 @@
-# Interfaces
-
 > [!TIP]
 > Interface: _"Here's a list of functions. I don't care what class you are, just implement the actual code inside those functions."_
 
