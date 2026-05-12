@@ -42,4 +42,4 @@ public class LocalDiskSave : ISaveSystem
 }
 ```
 
-*🤖* *| AI-generated example*
+*🤖 AI-generated example*
