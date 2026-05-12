@@ -15,7 +15,7 @@
 * In unit testing, it is overkill to pass mock data via an interface, for the sake of being able to swap behaviors.
   * Directly pass a dummy data class for testing.
   * Interfaces are there for interchangeability of external components, not data classes. 
-* *🤖 AI example:* `User`, `Product`, `ShoppingCartItem`, `PlayerStats`
+* *🤖 AI example: `User`, `Product`, `ShoppingCartItem`, `PlayerStats`*
 
 ## For utility classes or functions
 * Utility classes or functions take inputs, process those without external interactions, and return outputs.
@@ -23,6 +23,7 @@
 * Utility classes are not external components.
   * So they don't have to benefit from the interchangeability by interfaces.
   * Test utility classes or functions as is without interfaces.
+* *🤖 AI Example: Internal `TaxCalculator` module*
 
 ## General rule: Abstract later (YAGNI Principle: You Aren't Gonna Need It)
 * Implement interfaces (abstraction) only if:
